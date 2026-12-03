@@ -36,6 +36,8 @@
 | 09 | [AI Agents](09-ai-agents.md) | The agent team (migration, inbox, Ask Diane, newsletter, classes), how they connect, costs, guardrails. Prompts in [`/agents`](../../agents/) |
 | 08 | [Ask Diane Assistant](08-ask-diane-assistant.md) | AI kitchen helper for substitutions, with trust rules, build, rollout and metrics |
 | 07 | [Content & Offer Model](07-content-and-offer-model.md) | Free vs. book vs. services; cannibalization rules; why the cookbook is a relationship builder; services catalog |
+| 10 | [Final Recommendations](10-final-recommendations.md) | The five ranked priorities presented to Diane, with costs, timing, payoff, evidence and MK-320 course concepts |
+| 11 | [One-Page Action Plan](11-one-page-action-plan.md) | The page Diane keeps: priorities, what to do first, and why |
 | — | [Department reports](../departments/) | Market, Product & Tech and Revenue research behind the numbers above: [Market](../departments/diane-market.md), [Product & Tech](../departments/diane-product.md), [Revenue](../departments/diane-revenue.md) |
 
 ## Tags
