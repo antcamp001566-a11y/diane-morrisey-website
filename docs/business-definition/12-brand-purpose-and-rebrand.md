@@ -4,7 +4,7 @@
 
 ## The pitch in one line
 
-**From Feed to Table: rebranding Diane Morrisey for the digital age.**
+**Got This Kitchen: rebranding Diane Morrisey for the digital age.**
 Today Diane is an Instagram creator whose recipes live on someone else's feed. The rebrand makes her a family-dinner brand with a home of its own, and every piece of the plan is a seat at that table.
 
 ## Purpose (why the brand exists) `[Suggested]`
@@ -20,7 +20,7 @@ Today Diane is an Instagram creator whose recipes live on someone else's feed. T
 | **Mission (how)** | Give every home cook the confidence to put a great meal on the table, with recipes anyone can make and everyone will love. |
 | **Vision (where)** | The place families turn to every night when they ask "what's for dinner?" |
 | **Promise (what cooks feel)** | You got this. |
-| **Brand idea (how it shows up)** | **Diane's Table.** Everything she offers is a seat at it: "Pull up a chair." |
+| **Brand name (how it shows up)** | **Got This Kitchen**, one family of names: Got This Kitchen (site and app), Got This Crew (community), Got This Live (classes), Got This Shop. Sign-off: "You got this." |
 
 ## The rebrand: from → to
 
@@ -49,6 +49,8 @@ Today Diane is an Instagram creator whose recipes live on someone else's feed. T
 - **Passes:** free recipes, swaps, the weekly plan, live cook-alongs, labeled partners for products she uses.
 - **Fails, so we cut it:** ads above the recipe (slows dinner down), recipes locked behind an email (gatekeeps the table), undisclosed sponsorships (breaks trust).
 
-## Name note
+## Name and look
 
-The prototype site is "Diane's Kitchen." If the team adopts this platform, rename it **Diane's Table** so the product, the community and the pitch share one idea. `[Team decision]`
+- **Name:** **Got This Kitchen**, from her book *You Got This!* The checkmark tile is the mark. `[Team decision; needs trademark and domain check]`
+- **Look, built for her market (women around her age, 59):** a mom's dream kitchen. Sage cabinets, marble, brass, blush and berry, with one leopard accent. Oswald for the wordmark, Allura script for "Diane's", Bricolage Grotesque and DM Sans for text.
+- **Her real starting point:** today her link in bio is a Linktree with five links (newsletter, book, Amazon storefront, LTK, a linens sale) and no recipes. The rebrand keeps her existing newsletter and turns it into the Thursday dinner plan.
